@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Techtales</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/all.min.js" crossorigin="anonymous"></script>
+
+
+<body>
+  <div id="header">
+    <div class="container">
+      <nav>
+        <img src="images.png" class="logo">
+
+        <!-- Sidebar Menu -->
+        <ul id="side-menu">
+          <li><a href="#header">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#project">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <i class="fas fa-xmark" onclick="closeMenu()"></i>  <!-- Close button -->
+        </ul>
+
+        <i class="fas fa-bars" onclick="openMenu()"></i> <!-- Open button -->
+      </nav>
+      <div class="header-text">
+        <p>Java developer</p>
+        <h1>Hi, I'm <span>Rutuja </span> <br> Sangole From India</h1>
+      </div>
+    </div>
+  </div>
+  <!-- -------------about--------------------->
+  <div id="about">
+    <div class="container">
+      <div class="row">
+        <div class="about-col-1">
+          <img src="user_resized.png" alt="">
+        </div>
+        <div class="about-col-2">
+          <h1 class="sub-title">About Me</h1>
+          <br>
+          <p>I am writing to express my interest in the Java Developer Internship position at your organization. I am currently pursuing a BTech in Computer Science at Cummins College OF Engineering for women Nagpur, and I am eager to apply my skills and academic knowledge in real-world projects.
+
+            Through my coursework, I have gained a strong understanding of core Java programming concepts, object-oriented design, data structures, and algorithms. I have hands-on experience building small-scale applications, which I believe has prepared me well for this internship. Additionally, I have worked with tools such as Vscode, IntelliJ IDEA to manage and maintain code effectively.
+            
+             I am confident that my technical skills, combined with my passion for Java development, would make me a valuable addition to your team.
+            
+            I am excited about the prospect of contributing to your projects and learning from the expertise of your development team. Thank you for considering my application. I look forward to the opportunity to discuss how my skills and experiences align with your needs.<br><br>
+            
+            Sincerely,
+            Rutuja Sangole</p>
+
+            <div class="tab-titles">
+              <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+              <p class="tab-links" onclick="opentab('experience')">Experience</p>
+              <p class="tab-links" onclick="opentab('education')">Education</p>
+            </div>
+            <div class="tab-contents active-tab" id="skills">
+              <ul>
+                <li><span>Front-end development</span><br>Web Applications</li>
+                <li><span>Java development</span><br>Web app Development</li>
+              </ul>
+            </div>
+            <div class="tab-contents" id="experience">
+              <ul>
+                <li><span>Mentorship Programme</span><br>(Persistent Systems)</li>
+                
+              </ul>
+            </div>
+            <div class="tab-contents" id="education">
+              <ul>
+                <li><span>2022 - 2026</span><br>BTech Computer Engineering</li>
+                <li><span>2021 - 2022</span><br>HSC Board</li>
+                <li><span>2020</span><br>SSC Board</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!---------------------------------------Services----------------------------------------->
+  <div id="services">
+    <div class="container">
+      <h1 class="sub-title">My Services</h1>
+      <div class="services-list">
+        <div>
+          <i class="fas fa-code fa-2x"></i>
+          <h2>Web Design</h2>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit, architecto. Dolorum reiciendis incidunt, praesentium nemo, a minima nulla doloremque saepe recusandae voluptatum necessitatibus tempora minus numquam corporis asperiores! Delectus, asperiores.</p>
+          <a href="#">Learn more</a>
+        </div>
+        <div>
+          <i class="fas fa-crop-alt fa-2x"></i>
+          <h2>Java WebApplication</h2>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit, architecto. Dolorum reiciendis incidunt, praesentium nemo, a minima nulla doloremque saepe recusandae voluptatum necessitatibus tempora minus numquam corporis asperiores! Delectus, asperiores.</p>
+          <a href="#">Learn more</a>
+        </div>
+       
+      </div>
+    </div>
+  </div>
+  <!-------------------------------------projects--------------------------------------------->
+  <div id="project">
+    <div class="container">
+      <h1 class="sub-tittle">My Work</h1>
+      <div class="work-list">
+        <div class="work">
+          <img src="work-1.png">
+          <div class="layer">
+            <h3>Url-Shortener</h3>
+            <p>Developed a backend for a URL Shortener using Spring Boot and MySQL, implementing JWT authentication and efficient URL mapping.</p>
+            <a href="#"><i class="fas fa-external-link-alt"></i></a>
+
+          </div>
+        </div>
+        <div class="work">
+          <img src="work-2.png">
+          <div class="layer">
+            <h3>MasterQuiz</h3>
+            <p>Developed a quiz platform to test and improve programming skills in Programming Languages.</p>
+            <a href="#"><i class="fas fa-external-link-alt"></i></a>
+
+          </div>
+        </div>
+        <div class="work">
+          <img src="work-3.png">
+          <div class="layer">
+            <h3>eSign Approver</h3>
+            <p>Built REST APIs using Spring Boot for role-based leave request handling and signature verification logic,Integrated a machine learning model to detect forged signatures and trigger email alerts via JavaMailSender. 
+</p>
+            <a href="#"><i class="fas fa-external-link-alt"></i></a>
+
+          </div>
+        </div>
+      </div>
+      <a href="#" class="btn">See more</a>
+    </div>
+  </div>
+
+<!--------------------------------------------------Contact-------------------------------------->
+<div id="contact">
+  <div class="container">
+    <div class="row">
+      <div class="contact-left">
+        <h1 class="sub-title">Contact Me</h1>
+        <p><i class="fas fa-paper-plane" style="color: #ff004f; margin-right: 15px; font-size: 25px;"></i> contact@example.com</p>
+        <p><i class="fa-solid fa-phone" style="color: #ff004f; margin-right: 15px; font-size: 25px;"></i> 0123456789</p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+        <a href="Rutuja Sangole.pdf" download class="btn btn2">Download Resume</a>
+      </div>
+      <div class="contact-right">
+        <form name="submit-to-google-sheet">
+          <input type="text" name="Name" placeholder="Your Name" required>
+          <input type="email" name="Email" placeholder="Your Email required">
+          <textarea name="Message" rows="6" placeholder="Your Message..."></textarea>
+          <button type="submit" class="btn btn2">Submit</button>
+        </form>
+        <span id="msg"></span>
+      </div>
+    </div>
+  </div>
+  <div class="copyright">
+    <p>Copyright TechTales. Made with <i class="fa-solid fa-heart"></i> by Rutuja</p>
+  </div>
+</div>
+  <script>
+    var tablinks = document.getElementsByClassName("tab-links");
+    var tabcontents = document.getElementsByClassName("tab-contents");
+
+    function opentab(tabname){
+      for(tablink of tablinks){
+        tablink.classList.remove("active-link")
+      }
+      for(tabcontent of tabcontents){
+        tabcontent.classList.remove("active-tab")
+      }
+      event.currentTarget.classList.add("active-link");
+      document.getElementById(tabname).classList.add("active-tab")
+    }
+    </script>
+    <!-- JavaScript -->
+  <script>
+    function openMenu() {
+        document.getElementById("side-menu").style.right = "0"; 
+    }
+
+    function closeMenu() {
+        document.getElementById("side-menu").style.right = "-250px"; 
+    }
+  </script>
+  <script>
+    const scriptURL = 'https://script.google.com/macros/s/AKfycbwShWCB5SPaOB6ZcMW1Up9ejsx-1J9mxsS9MZx3WZAB2JSjpSptfnU8Jm-v5wx7XeE1/exec'
+    const form = document.forms['submit-to-google-sheet']
+    const msg = document.getElementById("msg")
+  
+    form.addEventListener('submit', e => {
+      e.preventDefault()
+      fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+        .then(response => {
+          msg.innerHTML = "Message sent successfully"
+          setTimeout(function(){
+            msg.innerHTML = ""
+          }, 5000)
+          form.reset()
+        })
+        .catch(error => console.error('Error!', error.message))
+    })
+  </script>
+</body>
+</html>
